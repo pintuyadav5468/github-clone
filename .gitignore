@@ -1,0 +1,8 @@
+node_modules/
+server/github_clone.db
+server/uploads/
+.env
+.env.local
+.DS_Store
+dist/
+*.log
